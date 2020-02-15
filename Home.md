@@ -34,4 +34,6 @@ DATABASES = {
     }
 }
 
-
+接口文档：
+https://kdocs.cn/l/sUNIz4k1J?f=130
+[文档] 体温统计接口文档V1.0.docx
