@@ -1,4 +1,4 @@
-Welcome to the TemperatureStatistics wiki!
+[接口文档](https://kdocs.cn/l/sUNIz4k1J?f=130 [文档] 体温统计接口文档V1.0.docx)Welcome to the TemperatureStatistics wiki!
 分工，尽量全栈
 * 业务：元杰
 * 产品：晓哥
@@ -34,6 +34,4 @@ DATABASES = {
     }
 }
 
-接口文档：
-https://kdocs.cn/l/sUNIz4k1J?f=130
 [文档] 体温统计接口文档V1.0.docx
