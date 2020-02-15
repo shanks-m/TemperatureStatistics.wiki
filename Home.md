@@ -19,7 +19,7 @@ web框架
 * 阿里云
 * apache+？
 git账号
-MeiXXD,HaijunYin,Shawn12138,infy001
+MeiXXD,HaijunYin,Shawn12138,infy001,junzhuZ
 
 数据库信息
 
