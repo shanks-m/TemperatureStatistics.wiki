@@ -21,4 +21,15 @@ web框架
 git账号
 MeiXXD,HaijunYin,Shawn12138,infy001
 
+数据库信息
+DATABASES = {
+    'default': {
+        'ENGINE': 'django.db.backends.mysql',
+        'NAME': 'Temperatures',
+        'USER': 'root',
+        'PASSWORD': '1shift2',
+        'HOST': '47.116.65.85',
+        'PORT': '3306',
+    }
+}
 
