@@ -22,7 +22,7 @@ git账号
 MeiXXD,HaijunYin,Shawn12138,infy001
 
 数据库信息
-数据库信息
+
 DATABASES = {
     'default': {
         'ENGINE': 'django.db.backends.mysql',
